@@ -7,7 +7,7 @@ class Token {
 	}
 
 	public enum Code {
-		UNDEFINED, EOF, EOL, REM, PRINT, PRINTLN
+		UNDEFINED, EOF, EOL, REM, PRINT, PRINTLN, INPUT, GOTO, IF, FOR, NEXT, GOSUB, RETURN, END
 	}
 
 	protected Token(Code code, Type type, String value, int line, int fromPos, int toPos) {

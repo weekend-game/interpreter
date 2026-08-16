@@ -34,10 +34,10 @@ public class Interpreter {
 	public static final String APP_NAME = "Interpreter";
 
 	/** Version */
-	public static final String APP_VERSION = "00.03";
+	public static final String APP_VERSION = "01.00";
 
 	/** Date */
-	public static final String APP_DATE = "15.08.2026";
+	public static final String APP_DATE = "16.08.2026";
 
 	/** Copyright */
 	public static final String APP_COPYRIGHT = "(c) Weekend Game on Github.com, 2026";

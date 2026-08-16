@@ -18,6 +18,14 @@ class TokenReader {
 		command = new HashMap<String, Token.Code>();
 		command.put("PRINT", Token.Code.PRINT);
 		command.put("PRINTLN", Token.Code.PRINTLN);
+		command.put("INPUT", Token.Code.INPUT);
+		command.put("GOTO", Token.Code.GOTO);
+		command.put("IF", Token.Code.IF);
+		command.put("FOR", Token.Code.FOR);
+		command.put("NEXT", Token.Code.NEXT);
+		command.put("GOSUB", Token.Code.GOSUB);
+		command.put("RETURN", Token.Code.RETURN);
+		command.put("END", Token.Code.END);
 		command.put("REM", Token.Code.REM);
 	}
 
